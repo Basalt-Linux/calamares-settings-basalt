@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Install Basalt Linux
+GenericName=Calamares Installer
+Exec=calamares-install-basalt
+Comment=Calamares — Installer for Basalt Linux
+Keywords=calamares;system;install;basalt;installer
+Icon=install-basalt
+Terminal=false
+Categories=Qt;System;
+StartupWMClass=calamares
+StartupNotify=True

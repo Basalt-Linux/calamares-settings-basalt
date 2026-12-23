@@ -1,0 +1,5 @@
+calamares-settings-basalt (1.0) trixie; urgency=medium
+
+  * Initial Basalt Linux release, based on calamares-settings-debian 13.0.13.
+
+ -- Basalt Linux  Wed, 23 Dec 2026 12:22:00 +0500
