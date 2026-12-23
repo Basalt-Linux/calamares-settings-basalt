@@ -1,0 +1,11 @@
+---
+componentName: basalt
+strings:
+  productName: Basalt Linux
+  shortProductName: Basalt
+  version: KDE Edition
+  shortVersion: KDE
+  bootloaderEntryName: Basalt Linux
+images:
+  productLogo: logo.png
+  productWelcome: wallpaper.jpg
