@@ -6,3 +6,5 @@ calamares-install-basalt usr/bin
 artwork/install-basalt.png usr/share/pixmaps
 conf/calamares-desktop-icon.desktop etc/xdg/autostart
 add-calamares-desktop-icon usr/bin
+conf/calamares-installer-autostart.desktop etc/xdg/autostart
+calamares-installer-autostart usr/bin

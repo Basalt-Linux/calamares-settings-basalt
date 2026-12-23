@@ -1,0 +1,6 @@
+#!/bin/sh
+# Start the installer automatically when booted from the
+# "Install Basalt Linux" live GRUB entry.
+if grep -qw basalt-installer /proc/cmdline; then
+    exec calamares-install-basalt
+fi

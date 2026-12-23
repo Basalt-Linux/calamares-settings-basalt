@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Install Basalt Linux
+Exec=calamares-installer-autostart
+Icon=install-basalt
+NoDisplay=true
+X-KDE-autostart-phase=2
