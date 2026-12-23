@@ -9,10 +9,10 @@ windowPlacement: center
 strings:
     productName:         Basalt Linux
     shortProductName:    Basalt Linux
-    version:             KDE
-    shortVersion:        KDE
-    versionedName:       Basalt Linux KDE
-    shortVersionedName:  Basalt Linux KDE
+    version:             1.0
+    shortVersion:        1.0
+    versionedName:       Basalt Linux 1.0
+    shortVersionedName:  Basalt Linux 1.0
     bootloaderEntryName: Basalt Linux
     productUrl:          https://basaltlinux.gitlab.io
     supportUrl:          https://basaltlinux.gitlab.io
