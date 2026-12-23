@@ -6,6 +6,8 @@ Build-Depends: debhelper-compat (= 13), libglib2.0-bin
 Standards-Version: 4.6.2
 Rules-Requires-Root: no
 Homepage: https://github.com/Basalt-Linux/calamares-settings-basalt
+Vcs-Git: https://github.com/Basalt-Linux/calamares-settings-basalt.git
+Vcs-Browser: https://github.com/Basalt-Linux/calamares-settings-basalt
 
 Package: calamares-settings-basalt
 Architecture: all
