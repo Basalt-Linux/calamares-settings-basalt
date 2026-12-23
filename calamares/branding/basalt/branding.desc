@@ -14,8 +14,6 @@ strings:
     versionedName:       Basalt Linux 1.0
     shortVersionedName:  Basalt Linux 1.0
     bootloaderEntryName: Basalt Linux
-    productUrl:          https://basaltlinux.gitlab.io
-    supportUrl:          https://basaltlinux.gitlab.io
 
 sidebar: widget
 navigation: widget
