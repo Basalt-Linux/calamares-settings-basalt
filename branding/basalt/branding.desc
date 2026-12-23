@@ -1,11 +1,29 @@
 ---
 componentName: basalt
+welcomeStyleCalamares: false
+welcomeExpandingLogo: true
+windowExpanding: normal
+windowSize: 800px,520px
+windowPlacement: center
+sidebar: widget
+navigation: widget
 strings:
-  productName: Basalt Linux
-  shortProductName: Basalt
-  version: KDE Edition
-  shortVersion: KDE
-  bootloaderEntryName: Basalt Linux
+    productName: Basalt Linux
+    shortProductName: Basalt
+    version: KDE Edition
+    shortVersion: KDE
+    versionedName: Basalt Linux KDE Edition
+    shortVersionedName: Basalt KDE
+    bootloaderEntryName: Basalt Linux
+    productUrl: https://basaltlinux.gitlab.io/
 images:
-  productLogo: logo.png
-  productWelcome: wallpaper.jpg
+    productLogo: "logo.png"
+    productIcon: "icon.png"
+    productWelcome: "logo.png"
+slideshow: "show.qml"
+slideshowAPI: 2
+style:
+    sidebarBackground: "#FFFFFF"
+    sidebarText: "#1A1A1A"
+    sidebarTextHighlight: "#FF5A00"
+    sidebarTextSelect: "#FFFFFF"
