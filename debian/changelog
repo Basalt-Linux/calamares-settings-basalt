@@ -1,3 +1,9 @@
+calamares-settings-basalt (2.3) trixie; urgency=medium
+
+  * Support LightDM alongside SDDM; show the edition version from the system.
+
+ -- Basalt Linux  Thu, 31 Dec 2026 01:36:00 +0500
+
 calamares-settings-basalt (2.2) trixie; urgency=medium
 
   * Orange progress bar via branding stylesheet.
