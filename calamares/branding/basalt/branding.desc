@@ -9,10 +9,10 @@ windowPlacement: center
 strings:
     productName:         Basalt Linux
     shortProductName:    Basalt Linux
-    version:             ${VERSION_ID}
-    shortVersion:        ${VERSION_ID}
-    versionedName:       Basalt Linux ${VERSION_ID}
-    shortVersionedName:  Basalt Linux ${VERSION_ID}
+    version:             "${VERSION_ID}"
+    shortVersion:        "${VERSION_ID}"
+    versionedName:       "Basalt Linux ${VERSION_ID}"
+    shortVersionedName:  "Basalt Linux ${VERSION_ID}"
     bootloaderEntryName: Basalt Linux
 
 sidebar: widget
