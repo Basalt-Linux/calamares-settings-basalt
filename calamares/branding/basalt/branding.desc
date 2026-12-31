@@ -20,7 +20,7 @@ navigation: widget
 
 images:
     productLogo:         "logo.png"
-    productIcon:         "logo.png"
+    productIcon:         "install-basalt.png"
     productWelcome:      "welcome.png"
 
 slideshow:               "show.qml"
