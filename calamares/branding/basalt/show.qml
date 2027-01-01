@@ -45,6 +45,7 @@ Presentation
             wrapMode: Text.WordWrap
             width: 600
             horizontalAlignment: Text.Center
+            color: "#F7F7F7"
         }
     }
 

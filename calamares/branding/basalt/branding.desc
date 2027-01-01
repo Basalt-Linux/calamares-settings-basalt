@@ -27,8 +27,8 @@ slideshow:               "show.qml"
 stylesheet:              "stylesheet.qss"
 
 style:
-   SidebarBackground:    "#FAFAF8"
-   SidebarText:          "#1A1A1A"
+   SidebarBackground:    "#1A1A1A"
+   SidebarText:          "#A7A7A7"
    SidebarTextCurrent:   "#FFFFFF"
    SidebarBackgroundCurrent: "#FF5A00"
 
