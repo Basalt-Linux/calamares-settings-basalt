@@ -30,6 +30,10 @@ Presentation
     }
 
     Slide {
+        Rectangle {
+            anchors.fill: parent
+            color: "#1E1E1E"
+        }
         Image {
             id: background1
             source: "slide1.png"
@@ -45,7 +49,7 @@ Presentation
             wrapMode: Text.WordWrap
             width: 600
             horizontalAlignment: Text.Center
-            color: "#F7F7F7"
+            color: "#FFFFFF"
         }
     }
 

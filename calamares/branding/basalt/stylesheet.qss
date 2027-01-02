@@ -209,3 +209,38 @@ QMenu::item:selected {
 QSplitter::handle {
     background-color: #383838;
 }
+
+/* Left panel: one flat colour, one divider line to the right side. */
+#sidebarApp, #sidebarApp QWidget, #sidebarApp QLabel,
+#sidebarApp QListView, #sidebarApp QTreeView {
+    background-color: #1A1A1A;
+    border: none;
+}
+#sidebarApp {
+    border-right: 1px solid #383838;
+}
+#logoApp {
+    background-color: #1A1A1A;
+    border: none;
+}
+/* About in the left panel: plain text only, no button shape. */
+#sidebarApp QPushButton, QPushButton#aboutButton {
+    background-color: transparent;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 4px 8px;
+    min-height: 0;
+    color: #A7A7A7;
+    font-weight: normal;
+}
+#sidebarApp QPushButton:hover, QPushButton#aboutButton:hover {
+    background-color: transparent;
+    border: none;
+    color: #FF5A00;
+}
+#sidebarApp QPushButton:pressed, QPushButton#aboutButton:pressed {
+    background-color: transparent;
+    border: none;
+    color: #FFFFFF;
+}

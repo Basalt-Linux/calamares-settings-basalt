@@ -1,3 +1,10 @@
+calamares-settings-basalt (2.6) trixie; urgency=medium
+
+  * Flat one-colour left panel with a single divider line; About is plain text.
+  * Dark Basalt Dusk slide in the laptop screen, logo on one side, white text.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 09:16:00 +0500
+
 calamares-settings-basalt (2.5) trixie; urgency=medium
 
   * Dark installer theme matching the Basalt dark palette.
