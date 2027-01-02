@@ -1,54 +1,6 @@
-calamares-settings-basalt (2.8) trixie; urgency=medium
+calamares-settings-basalt (2.9) trixie; urgency=medium
 
-  * Update installer slide and welcome picture.
+  * Slideshow background fills the whole area at any window size.
 
- -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 09:45:00 +0500
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 16:35:00 +0500
 
-calamares-settings-basalt (2.7) trixie; urgency=medium
-
-  * Update installer slide and welcome picture.
-
- -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 09:33:00 +0500
-
-calamares-settings-basalt (2.6) trixie; urgency=medium
-
-  * Flat one-colour left panel with a single divider line; About is plain text.
-  * Dark Basalt Dusk slide in the laptop screen, logo on one side, white text.
-
- -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 09:16:00 +0500
-
-calamares-settings-basalt (2.5) trixie; urgency=medium
-
-  * Dark installer theme matching the Basalt dark palette.
-
- -- Basalt Linux <basaltlinux@users.noreply.github.com>  Fri, 01 Jan 2027 23:37:00 +0500
-
-calamares-settings-basalt (2.4) trixie; urgency=medium
-
-  * Use the installer icon for the installer window.
-
- -- Basalt Linux <basaltlinux@users.noreply.github.com>  Thu, 31 Dec 2026 19:00:00 +0500
-
-calamares-settings-basalt (2.3) trixie; urgency=medium
-
-  * Support LightDM alongside SDDM; show the edition version from the system.
-
- -- Basalt Linux  Thu, 31 Dec 2026 01:36:00 +0500
-
-calamares-settings-basalt (2.2) trixie; urgency=medium
-
-  * Orange progress bar via branding stylesheet.
-
- -- Basalt Linux  Wed, 23 Dec 2026 19:30:00 +0500
-
-calamares-settings-basalt (2.1) trixie; urgency=medium
-
-  * Remove calamares on install; installer autostart entry.
-
- -- Basalt Linux  Wed, 23 Dec 2026 16:50:00 +0500
-
-calamares-settings-basalt (2.0) trixie; urgency=medium
-
-  * Initial Basalt Linux release, based on calamares-settings-debian 13.0.13.
-
- -- Basalt Linux  Wed, 23 Dec 2026 12:22:00 +0500

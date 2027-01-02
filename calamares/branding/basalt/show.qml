@@ -1,27 +1,16 @@
-/* === This file is part of Calamares - <http://github.com/calamares> ===
- *
- *   Copyright 2015, Teo Mrnjavac <teo@kde.org>
- *   Copyright 2018-2019, Jonathan Carter <jcc@debian.org>
- *
- *   Calamares is free software: you can redistribute it and/or modify
- *   it under the terms of the GNU General Public License as published by
- *   the Free Software Foundation, or (at your option) any later version.
- *
- *   Calamares is distributed in the hope that it will be useful,
- *   but WITHOUT ANY WARRANTY; without even the implied warranty of
- *   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
- *   GNU General Public License for more details.
- *
- *   You should have received a copy of the GNU General Public License
- *   along with Calamares. If not, see <http://www.gnu.org/licenses/>.
- */
-
+/* Basalt Linux installer slideshow. */
 import QtQuick 2.0;
 import calamares.slideshow 1.0;
 
 Presentation
 {
     id: presentation
+    anchors.fill: parent
+
+    Rectangle {
+        anchors.fill: parent
+        color: "#1E1E1E"
+    }
 
     Timer {
         interval: 20000
@@ -30,6 +19,7 @@ Presentation
     }
 
     Slide {
+        anchors.fill: parent
         Rectangle {
             anchors.fill: parent
             color: "#1E1E1E"
@@ -37,20 +27,23 @@ Presentation
         Image {
             id: background1
             source: "slide1.png"
-            width: 467; height: 280
-            fillMode: Image.PreserveAspectFit
             anchors.centerIn: parent
+            anchors.verticalCenterOffset: -24
+            width: Math.min(parent.width * 0.94, 760)
+            height: Math.min(parent.height * 0.76, 456)
+            fillMode: Image.PreserveAspectFit
+            smooth: true
         }
         Text {
-            anchors.horizontalCenter: background1.horizontalCenter
+            anchors.horizontalCenter: parent.horizontalCenter
             anchors.top: background1.bottom
-            text: qsTr("Welcome to Basalt Linux.<br/>"+
+            anchors.topMargin: 10
+            width: parent.width * 0.9
+            text: qsTr("Welcome to Basalt Linux.<br/>" +
                   "The rest of the installation is automated and should complete in a few minutes.")
             wrapMode: Text.WordWrap
-            width: 600
             horizontalAlignment: Text.Center
             color: "#FFFFFF"
         }
     }
-
 }
