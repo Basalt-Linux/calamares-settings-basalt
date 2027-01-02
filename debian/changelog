@@ -1,3 +1,9 @@
+calamares-settings-basalt (2.7) trixie; urgency=medium
+
+  * Update installer slide and welcome picture.
+
+ -- Basalt Linux <basaltlinux@users.noreply.github.com>  Sat, 02 Jan 2027 09:33:00 +0500
+
 calamares-settings-basalt (2.6) trixie; urgency=medium
 
   * Flat one-colour left panel with a single divider line; About is plain text.
